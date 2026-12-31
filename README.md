@@ -5,3 +5,4 @@
 - 提交身份：xiaonuo802
 - 提交邮箱：284224433+xiaonuo802@users.noreply.github.com
 - 已启用 GPG 提交签名（ed25519, key F8771A9DBDED6FC6）
+- GPG 公钥上传后验证提交：2026-12-31 15:00:34
