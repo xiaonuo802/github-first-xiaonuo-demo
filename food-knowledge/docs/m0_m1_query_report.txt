@@ -1,0 +1,28 @@
+=== 1) FoodOn 标准类查询（M0 验收） ===
+  FOODON_00002473 -> apple | parents=["FOODON_03310788", "PO_0030110"]
+  FOODON 标准类总数=29255（>=100 达标）
+=== 2) 中文别名 -> 标准实体链接 ===
+  '西红柿' -> food_tomato | 番茄 (tomato) | FOODON_03301453 | FoodOn label=tomato
+  '土豆' -> food_potato | 马铃薯 (potato) | FOODON_03315354 | FoodOn label=potato
+  '芝士' -> food_cheese | 奶酪 (cheese) | FOODON_03000287 | FoodOn label=cheese
+  '牛乳' -> food_milk | 牛奶 (bovine milk beverage) | FOODON_00001042 | FoodOn label=bovine milk beverage
+=== 3) 带证据的营养查询（2 跳） ===
+  苹果 -[contains_nutrient]-> 钠: 1.01 mg/100g | evidence=USDA FoodData Central — Foundation Foods (2025-04-24) (tier=1, score=1.0, ver=foundation)
+  苹果 -[contains_nutrient]-> 脂肪: 0.162 g/100g | evidence=USDA FoodData Central — Foundation Foods (2025-04-24) (tier=1, score=1.0, ver=foundation)
+  苹果 -[contains_nutrient]-> 膳食纤维: 2.08 g/100g | evidence=USDA FoodData Central — Foundation Foods (2025-04-24) (tier=1, score=1.0, ver=foundation)
+  苹果 -[contains_nutrient]-> 钙: 5.98 mg/100g | evidence=USDA FoodData Central — Foundation Foods (2025-04-24) (tier=1, score=1.0, ver=foundation)
+  苹果 -[contains_nutrient]-> 蛋白质: 0.148 g/100g | evidence=USDA FoodData Central — Foundation Foods (2025-04-24) (tier=1, score=1.0, ver=foundation)
+  苹果 -[contains_nutrient]-> 碳水化合物: 15.7 g/100g | evidence=USDA FoodData Central — Foundation Foods (2025-04-24) (tier=1, score=1.0, ver=foundation)
+=== 4) 按日期过滤指南版本 ===
+  as_of=2026-06-01
+  牛奶 governed_by v2026 | [DEMO] 示例膳食钠摄入指引 | 2026-01-01..None | evidence=[DEMO] 示例膳食钠摄入指引 (score=0.2)
+=== 5) 多证据交叉印证（FoodAtlas 式 attestation） ===
+  面包 / 蛋白质 = 12.3 g/100g | USDA FoodData Central — Foundation Foods (2025-04-24) (tier=1, score=1.0)
+  面包 / 蛋白质 = 8.1 g/100g | Open Food Facts (crowdsourced product data) (tier=2, score=0.7)
+=== 6) 证据与三元组统计（按来源类型） ===
+  dataset: evidence=28 triplets=158
+  ontology: evidence=1 triplets=22
+  guideline: evidence=2 triplets=6
+  demo_synthetic: evidence=1 triplets=0
+=== 7) 歧义隔离区（不进主图） ===
+  西红柿炒蛋 -> 维生素C | reason=复合菜谱，无法直接归属单一原料

@@ -1,0 +1,8 @@
+food_bread: 3760049790214 | Pain De Mie Bio | 5 nutrients
+food_cheese: 6111246721261 | Fromage Blanc Nature | 4 nutrients
+food_yogurt: 20047559 | Yogurt Greek Style | 5 nutrients
+food_olive_oil: 6191509900855 | Organic Extra Virgin Olive Oil | 6 nutrients
+food_orange_juice: 3502110006790 | Tropicana 100% oranges pressées sans pulpe format familial 1,5 L | 5 nutrients
+food_coffee: SKIPPED_NO_MATCHING_PRODUCT
+food_sugar: 6111029000118 | Cosumar Sucre En Lingot Pour Le Thé 1 kg | 5 nutrients
+OFF_EVIDENCE=6 OFF_TRIPLETS=30
