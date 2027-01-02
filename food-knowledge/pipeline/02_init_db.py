@@ -5,7 +5,7 @@ import json
 import sqlite3
 from pathlib import Path
 
-ROOT = Path(r'E:\baidu\food-knowledge')
+ROOT = Path(__file__).resolve().parents[1]
 DB = ROOT / 'data' / 'db' / 'food_kg.sqlite'
 SCHEMA = ROOT / 'contracts' / 'schema.sql'
 CLASSES = ROOT / 'ontology' / 'foodon_classes.jsonl'

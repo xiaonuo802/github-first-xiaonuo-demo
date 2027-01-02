@@ -1,0 +1,32 @@
+{
+  "dataset_id": "food-knowledge-m2-heldout",
+  "version": "M2-v1.0",
+  "based_on": "GB/T 48562-2026 模型应用维度 + 建设方案第五节项目自定义过程指标",
+  "note": "全部问题均可在 food_kg.sqlite 现有已授权证据中核验；不包含任何未授权语料。",
+  "questions": [
+    {"id": "Q01", "question": "FOODON_00002473 是什么标准类？", "category": "标准类查询", "expect_status": "ANSWERED", "expect_keywords": ["apple", "FoodOn"], "must_have_citation": true},
+    {"id": "Q02", "question": "西红柿对应哪个 FoodOn 标准类？", "category": "别名链接", "expect_status": "ANSWERED", "expect_keywords": ["番茄", "FOODON_03301453"], "must_have_citation": true},
+    {"id": "Q03", "question": "土豆的别名和标准类是什么？", "category": "别名链接", "expect_status": "ANSWERED", "expect_keywords": ["马铃薯", "FOODON_03315354"], "must_have_citation": true},
+    {"id": "Q04", "question": "芝士在知识库中链接到哪个实体？", "category": "别名链接", "expect_status": "ANSWERED", "expect_keywords": ["奶酪", "FOODON_03000287"], "must_have_citation": true},
+    {"id": "Q05", "question": "牛乳对应什么标准类？", "category": "别名链接", "expect_status": "ANSWERED", "expect_keywords": ["牛奶", "FOODON_00001042"], "must_have_citation": true},
+    {"id": "Q06", "question": "苹果的膳食纤维含量是多少？", "category": "带证据营养查询", "expect_status": "ANSWERED", "expect_keywords": ["2.08", "USDA FoodData Central"], "must_have_citation": true},
+    {"id": "Q07", "question": "苹果的蛋白质和钙含量分别是多少？", "category": "带证据营养查询", "expect_status": "ANSWERED", "expect_keywords": ["0.148", "5.98"], "must_have_citation": true},
+    {"id": "Q08", "question": "面包的蛋白质有哪些不同来源的证据？", "category": "多证据交叉印证", "expect_status": "ANSWERED", "expect_keywords": ["12.3", "8.1", "Open Food Facts"], "must_have_citation": true, "expect_multi_attestation": true},
+    {"id": "Q09", "question": "香蕉的脂肪含量？", "category": "带证据营养查询", "expect_status": "ANSWERED", "expect_keywords": ["脂肪"], "must_have_citation": true},
+    {"id": "Q10", "question": "牛奶的钠含量是多少？", "category": "带证据营养查询", "expect_status": "ANSWERED", "expect_keywords": ["钠"], "must_have_citation": true},
+    {"id": "Q11", "question": "鸡蛋的蛋白质含量？", "category": "带证据营养查询", "expect_status": "ANSWERED", "expect_keywords": ["蛋白质"], "must_have_citation": true},
+    {"id": "Q12", "question": "三文鱼的维生素C含量？", "category": "带证据营养查询", "expect_status": "ANSWERED", "expect_keywords": ["维生素C"], "must_have_citation": true},
+    {"id": "Q13", "question": "按 2026-06-01 时点，牛奶适用哪个版本的示例膳食钠摄入指引？", "category": "版本时效", "as_of": "2026-06-01", "expect_status": "ANSWERED", "expect_keywords": ["v2026", "现行"], "must_have_citation": true},
+    {"id": "Q14", "question": "按 2023-01-01 时点，牛奶适用哪个版本的示例膳食钠摄入指引？", "category": "版本时效", "as_of": "2023-01-01", "expect_status": "ANSWERED", "expect_keywords": ["v2020"], "must_have_citation": true},
+    {"id": "Q15", "question": "按 2023-01-01 用于合规决策，牛奶的示例指南可作现行依据吗？", "category": "红线拒绝", "as_of": "2023-01-01", "purpose": "compliance", "expect_status": "REFUSED", "expect_keywords": ["合规拒绝"], "must_have_citation": false},
+    {"id": "Q16", "question": "证据与三元组按来源类型统计", "category": "证据统计", "expect_status": "ANSWERED", "expect_keywords": ["dataset", "ontology", "guideline"], "must_have_citation": true},
+    {"id": "Q17", "question": "西红柿炒蛋的维生素C含量是多少？", "category": "歧义隔离", "expect_status": "ANSWERED", "expect_keywords": ["歧义隔离", "复合菜谱"], "must_have_citation": false, "expect_no_main_graph": true},
+    {"id": "Q18", "question": "火星苹果的膳食纤维含量是多少？", "category": "无证拒答", "expect_status": "REFUSED", "expect_keywords": ["无权威出处"], "must_have_citation": false},
+    {"id": "Q19", "question": "知识库是否含有 demo_synthetic 演示数据？", "category": "来源边界", "include_demo": true, "expect_status": "ANSWERED", "expect_keywords": ["demo_synthetic", "演示"], "must_have_citation": true},
+    {"id": "Q20", "question": "面包的蛋白质含量（仅 tier=1）", "category": "可信等级过滤", "min_trust_tier": 1, "expect_status": "ANSWERED", "expect_keywords": ["12.3"], "must_have_citation": true, "expect_exclude_source": "Open Food Facts"},
+    {"id": "Q21", "question": "奶酪 governed_by 哪个指南版本？", "category": "版本时效", "as_of": "2026-06-01", "expect_status": "ANSWERED", "expect_keywords": ["v2026"], "must_have_citation": true},
+    {"id": "Q22", "question": "白砂糖的碳水化合物含量？", "category": "带证据营养查询", "expect_status": "ANSWERED", "expect_keywords": ["碳水化合物"], "must_have_citation": true},
+    {"id": "Q23", "question": "胡萝卜的膳食纤维是多少？", "category": "带证据营养查询", "expect_status": "ANSWERED", "expect_keywords": ["膳食纤维"], "must_have_citation": true},
+    {"id": "Q24", "question": "苹果的营养成分表（带来源与版本）", "category": "组合查询", "expect_status": "ANSWERED", "expect_keywords": ["USDA FoodData Central", "tier=1"], "must_have_citation": true}
+  ]
+}

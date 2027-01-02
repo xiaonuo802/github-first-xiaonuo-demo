@@ -11,7 +11,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-ROOT = Path(r'E:\baidu\food-knowledge')
+ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / 'data' / 'raw' / 'fdc'
 REPORT = ROOT / 'docs' / 'fdc_candidates.txt'
 API_KEY = 'DEMO_KEY'

@@ -7,11 +7,12 @@ this is the standard *classification skeleton*, not a reasoner.
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 from lxml import etree
 
-ROOT = Path(r'E:\baidu\food-knowledge')
-SRC = Path(r'E:\baidu\food-refs\foodon\foodon-base.owl')
+ROOT = Path(__file__).resolve().parents[1]
+SRC = Path(os.environ.get('FOODON_OWL', ROOT / 'data' / 'raw' / 'foodon' / 'foodon-base.owl'))
 OUT = ROOT / 'ontology' / 'foodon_classes.jsonl'
 
 RDF = 'http://www.w3.org/1999/02/22-rdf-syntax-ns#'

@@ -7,8 +7,9 @@ import sqlite3
 import sys
 from pathlib import Path
 
-DB = Path(r'E:\baidu\food-knowledge\data\db\food_kg.sqlite')
-REPORT = Path(r'E:\baidu\food-knowledge\docs\m0_m1_query_report.txt')
+ROOT = Path(__file__).resolve().parents[1]
+DB = ROOT / 'data' / 'db' / 'food_kg.sqlite'
+REPORT = ROOT / 'docs' / 'm0_m1_query_report.txt'
 
 
 def main() -> None:
